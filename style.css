@@ -20,3 +20,6 @@
 }
 
 .story .visual-top{display:none}
+.story .visual{background:radial-gradient(ellipse at 69% 49%,rgba(255,255,255,.045) 0%,transparent 49%),radial-gradient(ellipse at 68% 45%,#1f1f1f 0%,#0d0d0d 54%,#080808 100%)}
+.meter span{width:100%;transform:scaleX(0);transform-origin:left center;transition:none}
+@media(max-width:800px){.story .visual{background:radial-gradient(ellipse at 50% 33%,rgba(255,255,255,.045),transparent 49%),radial-gradient(ellipse at 50% 40%,#272727 0%,#101010 45%,#080808 90%)}}
